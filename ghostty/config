@@ -1,0 +1,17 @@
+title = " "
+theme = dark:catppuccin-mocha.conf,light:catppuccin-latte.conf
+mouse-hide-while-typing = true
+background-blur-radius = 20
+background-opacity = 0.85
+macos-titlebar-style = transparent
+
+keybind = super+left=unbind
+keybind = super+right=unbind
+keybind = super+up=unbind
+keybind = super+down=unbind
+keybind = super+t=unbind
+keybind = super+d=unbind
+
+window-padding-balance = true
+window-padding-x = 0
+window-padding-y = 3

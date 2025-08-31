@@ -1,0 +1,10 @@
+# Ignore all directories
+*/
+
+# But don't ignore these specific directories
+!nvim/
+!ghostty/
+!aerospace/
+!zellij/
+# Don't ignore files in the root directory
+!*.*
