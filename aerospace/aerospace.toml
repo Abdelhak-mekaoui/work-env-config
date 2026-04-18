@@ -64,8 +64,10 @@ automatically-unhide-macos-hidden-apps = false
     D = 'main'  # workspace D goes to main monitor (default screen)
     W = 'secondary'  # workspace W goes to secondary monitor
     w = ['secondary', 'main']
+    P = 'secondary'  # workspace W goes to secondary monitor
+    p = ['secondary', 'main']
+    Z = 'secondary'  # workspace W goes to secondary monitor
     z = ['secondary', 'main']
-
 # 'main' binding mode declaration
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
 # 'main' binding mode must be always presented
